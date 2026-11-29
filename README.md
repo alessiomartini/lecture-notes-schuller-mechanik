@@ -9,6 +9,7 @@ followed by a part on his papers on port-Hamiltonian systems. One chapter per le
 - Transcripts: `python -I -X utf8 tools/transcripts.py` turns YouTube captions or whisper output in
   `materials/transcripts/raw/` into `materials/transcripts/CXX-VYY.txt` (C = chapter, V = video of the chapter);
   `tools/whisper.py` transcribes lectures without captions. `materials/` is gitignored (third-party material, never committed).
+  Needs the private repo `alessiomartini/yt-transcripts` cloned next to this one (shared core).
 
 ## Backup sources (checking only, never copied)
 - Backup notes (checking only, never copied): Apoorv Potnis, [apoorvpotnis/schuller_classical](https://github.com/apoorvpotnis/schuller_classical) (English, work in progress, from auto-translated subtitles). No licence stated: all rights reserved.
