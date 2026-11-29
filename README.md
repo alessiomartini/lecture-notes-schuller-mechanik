@@ -14,5 +14,5 @@ followed by a part on his papers on port-Hamiltonian systems. One chapter per le
 ## Backup sources (checking only, never copied)
 - Backup notes (checking only, never copied): Apoorv Potnis, [apoorvpotnis/schuller_classical](https://github.com/apoorvpotnis/schuller_classical) (English, work in progress, from auto-translated subtitles). No licence stated: all rights reserved.
 
-Full inventory of Schuller's material: `../lecture-notes-schuller-courses/SOURCES.md` (local).
+Full inventory of Schuller's material: `../archive-schuller-sources/SOURCES.md` (local archive).
 All rights on the lectures belong to their authors; these are personal, non-commercial study notes.
