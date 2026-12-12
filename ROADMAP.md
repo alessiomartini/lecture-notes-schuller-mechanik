@@ -28,7 +28,7 @@
 - [x] Ch20 L20 Flows in phase space
 - [x] Ch21 L21 Symmetries and conserved quantities
 - [x] Ch22 L22 General relativity: kinematics
-- [ ] Ch23 L23 General relativity: dynamics of matter and spacetime
+- [x] Ch23 L23 General relativity: dynamics of matter and spacetime
 
 ## Parte II: Port-Hamiltonian systems (ch. 24-28)
 - [ ] Ch24 arXiv:2012.01818 Port-Hamiltonian modeling of ideal fluid flow I
@@ -44,6 +44,7 @@
 ## Log
 - 2026-12-12: chapters 20-21 verified against the transcripts (no content missing; build clean).
 - 2026-12-12: chapter 22 written (relativistic spacetime, signature, cones and time orientation, particles, black hole/wormhole/time machine, light clock and proper time); numbers of the twin ticks and some Hawking/Schwarzschild history marked not checked.
+- 2026-12-12: chapter 23 written (observers and simultaneity, electromagnetic field strength, actions of particles and fields, Einstein-Hilbert action and Einstein equations, three tests, cosmology and Friedmann equations, Big Bang); metric form, Friedmann equations and Maxwell prefactor reconstructed from garbled captions and marked [?].
 - 2026-11-29: tools/whisper*.py imports decode/transcribe from yt-transcripts/whisper_core.py; checked on a 30 s clip (distil-large-v3): output identical to the old script.
 - 2026-11-29: raw captions/whisper output moved here from lecture-notes-schuller-courses/materials/raw (materials/transcripts/raw); transcripts.py reads only its own folder; outputs byte-identical.
 - 2026-11-29: tools/transcripts.py imports the shared core from the private repo yt-transcripts (clone it next to this repo); regenerated transcripts and videos.tex byte-identical.
