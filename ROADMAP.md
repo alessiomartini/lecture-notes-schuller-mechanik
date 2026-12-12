@@ -25,8 +25,8 @@
 - [x] Ch17 L17 Practical calculation of prototypical systems
 - [x] Ch18 L18 Legendre transformation
 - [x] Ch19 L19 Hamilton's equations
-- [ ] Ch20 L20 Flows in phase space
-- [ ] Ch21 L21 Symmetries and conserved quantities
+- [x] Ch20 L20 Flows in phase space
+- [x] Ch21 L21 Symmetries and conserved quantities
 - [ ] Ch22 L22 General relativity: kinematics
 - [ ] Ch23 L23 General relativity: dynamics of matter and spacetime
 
@@ -42,6 +42,7 @@
 ## Decisioni e cose provate
 
 ## Log
+- 2026-12-12: chapters 20-21 verified against the transcripts (no content missing; build clean).
 - 2026-11-29: tools/whisper*.py imports decode/transcribe from yt-transcripts/whisper_core.py; checked on a 30 s clip (distil-large-v3): output identical to the old script.
 - 2026-11-29: raw captions/whisper output moved here from lecture-notes-schuller-courses/materials/raw (materials/transcripts/raw); transcripts.py reads only its own folder; outputs byte-identical.
 - 2026-11-29: tools/transcripts.py imports the shared core from the private repo yt-transcripts (clone it next to this repo); regenerated transcripts and videos.tex byte-identical.
