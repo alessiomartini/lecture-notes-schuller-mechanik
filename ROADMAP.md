@@ -35,13 +35,14 @@
 - [x] Ch25 arXiv:2012.01827 Port-Hamiltonian modeling of ideal fluid flow II
 - [x] Ch26 arXiv:2103.02277 Geometric and energy-aware decomposition of the Navier-Stokes equations
 - [x] Ch27 arXiv:2111.08439 Energetic decomposition of distributed systems with moving material domains
-- [ ] Ch28 arXiv:2607.20740 High-resolution decomposition of canonical Hamiltonian systems (with Krhac)
+- [x] Ch28 arXiv:2607.20740 High-resolution decomposition of canonical Hamiltonian systems (with Krhac)
 
 ## Idee
 
 ## Decisioni e cose provate
 
 ## Log
+- 2026-12-12: chapter 28 written (arXiv:2607.20740, Krhac-Schuller: trivial port-Hamiltonian reformulation, splitting/merging maps along M=Q_1x...xQ_N, bundle sum with overlapping bases, high-resolution storages, Dirac structure D_N and maps mu_n/sigma_i, refinement into D_omega_n, D_i and D_int; added not in the paper and marked: proofs of the inverse/rank statements, energy property, N=2/N=3 example; paper slips flagged in course notes: sum range and variable names in D_int, r<=2, x_{i_r} typos, domain of the storage curves, condition (b) not operational).
 - 2026-12-12: chapter 27 written (arXiv:2111.08439, moving material domains: Reynolds transport port, nested manifolds and partial trace, second representation of the moving port for no-slip, incompressible viscous fluid on a moving domain, rigid body on SE(3), FSI interconnection and wrench; paper slips flagged in course notes: valence convention, sign of the viscous term in (35), boundary pairings and sign in (38)-(39), f_d3 typo, torque formula).
 - 2026-12-12: chapter 26 written (arXiv:2103.02277, port-Hamiltonian Navier-Stokes: tensor-valued stress, exterior covariant derivative, off-shell/on-shell balance, bulk and shear resistive ports, D_NS, Ricci Laplacian, thermodynamics appendix); paper slips flagged in course notes (Table 3, R_kappa vs nabla v, boundary rows of D_NS, Ricci identity needs div v=0, "closed implies Ric nonzero").
 - 2026-12-12: chapter 25 written (arXiv:2012.01827, port-Hamiltonian ideal fluid flow II: isentropic and adiabatic compressible flow via internal-energy storage and the interconnection maps, incompressible flow with the pressure as Lagrange multiplier; paper slips flagged in course notes).
