@@ -31,7 +31,7 @@
 - [x] Ch23 L23 General relativity: dynamics of matter and spacetime
 
 ## Parte II: Port-Hamiltonian systems (ch. 24-28)
-- [ ] Ch24 arXiv:2012.01818 Port-Hamiltonian modeling of ideal fluid flow I
+- [x] Ch24 arXiv:2012.01818 Port-Hamiltonian modeling of ideal fluid flow I
 - [ ] Ch25 arXiv:2012.01827 Port-Hamiltonian modeling of ideal fluid flow II
 - [ ] Ch26 arXiv:2103.02277 Geometric and energy-aware decomposition of the Navier-Stokes equations
 - [ ] Ch27 arXiv:2111.08439 Energetic decomposition of distributed systems with moving material domains
@@ -42,6 +42,7 @@
 ## Decisioni e cose provate
 
 ## Log
+- 2026-12-12: chapter 24 written (arXiv:2012.01818, port-Hamiltonian ideal fluid flow I: forms, advected quantities, semi-direct product, Lie-Poisson and Stokes-Dirac structure of the kinetic energy); misprints of the paper flagged in course notes; background on differential forms added as a reminder (not in the paper).
 - 2026-12-12: chapters 20-21 verified against the transcripts (no content missing; build clean).
 - 2026-12-12: chapter 22 written (relativistic spacetime, signature, cones and time orientation, particles, black hole/wormhole/time machine, light clock and proper time); numbers of the twin ticks and some Hawking/Schwarzschild history marked not checked.
 - 2026-12-12: chapter 23 written (observers and simultaneity, electromagnetic field strength, actions of particles and fields, Einstein-Hilbert action and Einstein equations, three tests, cosmology and Friedmann equations, Big Bang); metric form, Friedmann equations and Maxwell prefactor reconstructed from garbled captions and marked [?].
