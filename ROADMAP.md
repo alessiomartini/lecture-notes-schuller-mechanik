@@ -34,7 +34,7 @@
 - [x] Ch24 arXiv:2012.01818 Port-Hamiltonian modeling of ideal fluid flow I
 - [x] Ch25 arXiv:2012.01827 Port-Hamiltonian modeling of ideal fluid flow II
 - [x] Ch26 arXiv:2103.02277 Geometric and energy-aware decomposition of the Navier-Stokes equations
-- [ ] Ch27 arXiv:2111.08439 Energetic decomposition of distributed systems with moving material domains
+- [x] Ch27 arXiv:2111.08439 Energetic decomposition of distributed systems with moving material domains
 - [ ] Ch28 arXiv:2607.20740 High-resolution decomposition of canonical Hamiltonian systems (with Krhac)
 
 ## Idee
@@ -42,6 +42,7 @@
 ## Decisioni e cose provate
 
 ## Log
+- 2026-12-12: chapter 27 written (arXiv:2111.08439, moving material domains: Reynolds transport port, nested manifolds and partial trace, second representation of the moving port for no-slip, incompressible viscous fluid on a moving domain, rigid body on SE(3), FSI interconnection and wrench; paper slips flagged in course notes: valence convention, sign of the viscous term in (35), boundary pairings and sign in (38)-(39), f_d3 typo, torque formula).
 - 2026-12-12: chapter 26 written (arXiv:2103.02277, port-Hamiltonian Navier-Stokes: tensor-valued stress, exterior covariant derivative, off-shell/on-shell balance, bulk and shear resistive ports, D_NS, Ricci Laplacian, thermodynamics appendix); paper slips flagged in course notes (Table 3, R_kappa vs nabla v, boundary rows of D_NS, Ricci identity needs div v=0, "closed implies Ric nonzero").
 - 2026-12-12: chapter 25 written (arXiv:2012.01827, port-Hamiltonian ideal fluid flow II: isentropic and adiabatic compressible flow via internal-energy storage and the interconnection maps, incompressible flow with the pressure as Lagrange multiplier; paper slips flagged in course notes).
 - 2026-12-12: chapter 24 written (arXiv:2012.01818, port-Hamiltonian ideal fluid flow I: forms, advected quantities, semi-direct product, Lie-Poisson and Stokes-Dirac structure of the kinetic energy); misprints of the paper flagged in course notes; background on differential forms added as a reminder (not in the paper).
