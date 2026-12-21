@@ -3,7 +3,7 @@
 ## Setup
 - [x] Repo skeleton (preamble, build, transcripts tool, empty main.tex)
 - [x] Download captions / audio, run `tools/transcripts.py`
-- [ ] Pilot: first chapter written and compiled
+- [x] Pilot: first chapter written and compiled
 
 ## Parte I: TP-1 Mechanik (ch. 1-23)
 - [x] Ch01 L01 Bird's-eye view
