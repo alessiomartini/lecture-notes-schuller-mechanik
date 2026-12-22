@@ -5,7 +5,7 @@ followed by a part on his papers on port-Hamiltonian systems. One chapter per le
 
 - Videos: YouTube (channel "Vorlesungen Physik", ids in `lecture-notes/videos.tex`),
   [FAU.tv](https://www.fau.tv/series/theoretische-physik-1-mechanik-tp-1-s14).
-- Build: `cd lecture-notes && python build.py all` (latexmk + scroll book `build/book.pdf`).
+- Build: `cd lecture-notes && python build.py all` (latexmk, A4 book `build/book.pdf`).
 - Transcripts: `python -I -X utf8 tools/transcripts.py` turns YouTube captions or whisper output in
   `materials/transcripts/raw/` into `materials/transcripts/CXX-VYY.txt` (C = chapter, V = video of the chapter);
   `tools/whisper.py` transcribes lectures without captions. `materials/` is gitignored (third-party material, never committed).

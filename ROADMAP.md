@@ -38,10 +38,12 @@
 - [x] Ch28 arXiv:2607.20740 High-resolution decomposition of canonical Hamiltonian systems (with Krhac)
 
 ## Idee
+- [ ] HTML version of the notes with collapsible examples/proofs (not possible in a PDF)
 
 ## Decisioni e cose provate
 
 ## Log
+- 2026-12-22: layout back to A4, one column: no right column, examples/proofs inline, course notes (grey) and history (brown) as real PDF comments (margin icon, text in popup); scroll build dropped; abstract says how the notes were made.
 - 2026-12-13: full build (build.py all) of ch1-28 + appendix: main.log without Overfull, errors or undefined references (the Sources-table Overfull warnings reported earlier do not occur any more, nothing to fix); build/book.pdf has 47 long pages.
 - 2026-12-12: chapter 28 written (arXiv:2607.20740, Krhac-Schuller: trivial port-Hamiltonian reformulation, splitting/merging maps along M=Q_1x...xQ_N, bundle sum with overlapping bases, high-resolution storages, Dirac structure D_N and maps mu_n/sigma_i, refinement into D_omega_n, D_i and D_int; added not in the paper and marked: proofs of the inverse/rank statements, energy property, N=2/N=3 example; paper slips flagged in course notes: sum range and variable names in D_int, r<=2, x_{i_r} typos, domain of the storage curves, condition (b) not operational).
 - 2026-12-12: chapter 27 written (arXiv:2111.08439, moving material domains: Reynolds transport port, nested manifolds and partial trace, second representation of the moving port for no-slip, incompressible viscous fluid on a moving domain, rigid body on SE(3), FSI interconnection and wrench; paper slips flagged in course notes: valence convention, sign of the viscous term in (35), boundary pairings and sign in (38)-(39), f_d3 typo, torque formula).
