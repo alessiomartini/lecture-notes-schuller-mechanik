@@ -355,7 +355,10 @@ The structure models adiabatic flow when its ports are set to
 \end{equation}
 the evolution of $\mu$ being as in the isentropic case, and with the definition of $\tilde\varphi_s^*$ the stress force is \phII{eq.~(53)}
 \begin{equation}\label{eq:ph2-fs-ad}
-  f_s=\tilde\varphi_\mu^*(\delta_\mu H_i)+\tilde\varphi_s^*(\delta_sH_i)=-(*\mu)\,\phd h+*(\delta_sH_i)\,\phd s=-(*\mu)\,\phd h+*(T\mu)\,\phd s=-(*\mu)\,\phd h+T(*\mu)\,\phd s=-\phd p,
+  \begin{split}
+  f_s&=\tilde\varphi_\mu^*(\delta_\mu H_i)+\tilde\varphi_s^*(\delta_sH_i)=-(*\mu)\,\phd h+*(\delta_sH_i)\,\phd s\\
+  &=-(*\mu)\,\phd h+*(T\mu)\,\phd s=-(*\mu)\,\phd h+T(*\mu)\,\phd s=-\phd p,
+  \end{split}
 \end{equation}
 the fourth equality because the Hodge star commutes with multiplication by functions and the last by the Gibbs equation \eqref{eq:ph2-gibbs2}. So $s$ and $\mu$ are advected with the flow and $f_s$ represents the pressure forces consistently with the thermodynamics.
 
@@ -394,7 +397,11 @@ with the same boundary port variables \eqref{eq:ph2-htport}.
 \end{align*}
 with total storage port variables $\bar f_s=(f_{\tilde v},f_\mu,f_s)\in\Omega^1(M)\times\Omega^n(M)\times\Omega^0(M)$ and $\bar e_s=(e_{\tilde v},e_\mu,e_s)\in\Omega^{n-1}(M)\times\Omega^0(M)\times\Omega^n(M)$. The bond space is $\mathcal B_{c,a}=\mathcal F_{c,a}\times\mathcal E_{c,a}$ with $\mathcal F_{c,a}=\Omega^1(M)\times\Omega^n(M)\times\Omega^0(M)\times\Omega^0(\partial M)$ and $\mathcal E_{c,a}=\Omega^{n-1}(M)\times\Omega^0(M)\times\Omega^n(M)\times\Omega^{n-1}(\partial M)$.
 \end{definition}
-The dynamics of adiabatic flow are recovered by setting $((-\dot{\tilde v},-\dot\mu,-\dot s),f_\partial,(\delta_{\tilde v}\bar H_t,\delta_\mu\bar H_t,\delta_s\bar H_t),e_\partial)\in\mathcal D_{c,a}$, which gives \phII{eqs.~(58), (59)}
+The dynamics of adiabatic flow are recovered by setting
+\[
+  \bigl((-\dot{\tilde v},-\dot\mu,-\dot s),f_\partial,(\delta_{\tilde v}\bar H_t,\delta_\mu\bar H_t,\delta_s\bar H_t),e_\partial\bigr)\in\mathcal D_{c,a},
+\]
+which gives \phII{eqs.~(58), (59)}
 \begin{align}
   \begin{pmatrix}\dot{\tilde v}\\\dot\mu\\\dot s\end{pmatrix}&=\begin{pmatrix}-\phd(\delta_\mu\bar H_t)-\iota_v\phd\tilde v+\dfrac{*\delta_s\bar H_t}{*\mu}\,\phd s\\-\phd(\delta_{\tilde v}\bar H_t)\\-\iota_v\phd s\end{pmatrix},\label{eq:ph2-ad-dyn}\\
   \bar H_t(\tilde v,\mu,s)&=\int_M\tfrac12(*\mu)\,\tilde v\wedge*\tilde v+U(*\mu,s)\,\mu,\nonumber

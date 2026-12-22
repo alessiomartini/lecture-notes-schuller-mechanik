@@ -84,8 +84,10 @@ That is the modern way of implementing it: the interaction fields are built (by 
 
 Now we set up the Newton equation, the second axiom (\cref{ax:nd-second}), for two particles, purely in the absolute space \ts{12}{1}{12:43}. For particle $1$ and particle $2$ it reads
 \begin{equation}\label{eq:tb-eom}
-  m_1\,\ddot x_1^{\alpha}\;=\;m_1\,W^\alpha(x_1)\;=\;-\,\frac{G_{\rm N}m_1m_2\,(x_1^\alpha-x_2^\alpha)}{\|x_1-x_2\|^3},\qquad
+  \begin{gathered}
+  m_1\,\ddot x_1^{\alpha}\;=\;m_1\,W^\alpha(x_1)\;=\;-\,\frac{G_{\rm N}m_1m_2\,(x_1^\alpha-x_2^\alpha)}{\|x_1-x_2\|^3},\\
   m_2\,\ddot x_2^{\alpha}\;=\;m_2\,W^\alpha(x_2)\;=\;-\,\frac{G_{\rm N}m_1m_2\,(x_2^\alpha-x_1^\alpha)}{\|x_1-x_2\|^3},
+  \end{gathered}
 \end{equation}
 where the covariant-derivative terms (the $\Gamma$'s) have disappeared: we chose the coordinates in such a clever way that all the $\Gamma$'s vanish on our absolute space (that was one of the assumptions: the space is flat), so the acceleration is just the second derivative of the components \ts{12}{1}{13:04}--\ts{12}{1}{13:46}.
 We do not yet need the explicit form of the right-hand sides: all that matters is that they are \emph{opposite}, which follows from \cref{thm:tb-third}.
