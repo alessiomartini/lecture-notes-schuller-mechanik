@@ -179,7 +179,7 @@ If the absolute space (the manifold on which we play the game) is \textbf{simply
 What is simply connected? A small excursion, an informal definition \ts{11}{1}{38:23}.
 \begin{definition}[Simply connected (einfach zusammenh\"angend), informal; new concept]\label{def:ng-simply}
 A topological space (a topological manifold) is \textbf{simply connected} if it is path connected and any continuous closed curve in it can be continuously contracted to a point, as follows. Take a topological space and a point in it, and consider there an arbitrary continuous closed curve $\gamma$ (continuous: preimages of open sets are open). The question: can one extend this to a \emph{family} of continuous curves
-$\Gamma\colon\R\times\R\to$ (space), $(\lambda,s)\mapsto\Gamma(\lambda,s)$, again continuous, such that $\gamma$ is a member of the family, $\Gamma(\lambda,0)=\gamma(\lambda)$, and such that the member at the parameter value $1$ is the \emph{trivial curve}, the curve which stays all the time at one point \ts{11}{1}{39:32}--\ts{11}{1}{40:54}?
+$\Gamma\colon\R\times\R\to$ (space), $(\lambda,s)\mapsto\Gamma(\lambda,s)$, again continuous, every member being a closed curve, such that $\gamma$ is a member of the family, $\Gamma(\lambda,0)=\gamma(\lambda)$, and such that the member at the parameter value $1$ is the \emph{trivial curve}, the curve which stays all the time at one point \ts{11}{1}{39:32}--\ts{11}{1}{40:54}?
 If such a family exists for every closed curve, the space is simply connected \ts{11}{1}{40:54}.
 \end{definition}
 Visually: one lays out a lasso in space and can pull it together, without cutting through, until it is contracted to a point; if it works for every lasso, then the space is simply connected \ts{11}{1}{41:15}. Now take a space in which one point is missing, in two dimensions: the plane minus a point. A lasso laid around the missing point can be pulled together but \emph{not to a point}: what is inside is no longer part of the space
@@ -219,7 +219,7 @@ A second point: we have seen that the whole Newtonian gravitation theory, in the
 
 \begin{theorem}[General solution of the Poisson equation (as said in class: ``there still stands an integral between the general solution and me'')]\label{thm:ng-solution}
 Take the field $\Phi$, which lives on the absolute space, but consider its chart representation in a suitable chart $x$ of the suitable atlas (if one is in love with simple notation, one can write the chart representation as a function of the three chart components $\alpha^1,\alpha^2,\alpha^3$, that is, ``the gravitational potential depends on the three space coordinates, namely those of the suitable chart'' as it has always been done).
-Then the general solution is
+Then the general solution is [precisely: the solution that vanishes at infinity, for a $\rho$ that is zero outside a bounded region; one may add any solution of $\Delta\Phi=0$]
 \begin{equation}\label{eq:ng-solution}
   \Phi(\alpha^1,\alpha^2,\alpha^3)\;=\;-\,G_{\rm N}\int\frac{\mathrm d\beta^1\,\mathrm d\beta^2\,\mathrm d\beta^3\;\rho(\beta^1,\beta^2,\beta^3)}{\sqrt{\sum_{i=1}^3\bigl(\alpha^i-\beta^i\bigr)^2}} ,
 \end{equation}

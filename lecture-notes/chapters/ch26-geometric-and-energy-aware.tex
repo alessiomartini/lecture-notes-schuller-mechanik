@@ -149,7 +149,7 @@ The paper introduces some terminology that is not standard in the literature but
 \begin{equation}\label{eq:ns-offshell}
   \dot H=\int_M\delta_{\tilde v}H\wedge\dot{\tilde v}+\delta_\mu H\wedge\dot\mu,
 \end{equation}
-where the variational derivatives are forms of the complementary degree, the \emph{co-energy variables}. They are \phNS{eqs.~(15), (16)}
+where the variational derivatives are forms of the complementary degree, the \emph{co-energy variables} [the order $\delta_{\tilde v}H\wedge\dot{\tilde v}$ of the paper is right for $n=3$; with the $\delta_{\tilde v}H$ below, for $n=2$ the two factors must be exchanged, and so in the other formulas of this chapter and the next where an $(n-1)$-form stands before a $1$-form]. They are \phNS{eqs.~(15), (16)}
 \begin{equation}\label{eq:ns-varder}
   \delta_{\tilde v}H=*\mu*\tilde v\in\Omega^{n-1}(M),\qquad\delta_\mu H=\tfrac12*(\tilde v\wedge*\tilde v)+h\in\Omega^0(M),
 \end{equation}
@@ -157,7 +157,7 @@ with the specific enthalpy $h=\frac{\partial}{\partial(*\mu)}\bigl(*\mu\,U(*\mu)
 \begin{equation}\label{eq:ns-enthalpy}
   \phd h=\frac{\phd p}{*\mu}
 \end{equation}
-(\cref{eq:ph2-enthalpy,eq:ph2-gibbs2}; the derivatives are those of \cref{eq:ph2-htvar}). Physically $\delta_{\tilde v}H$ is the mass inflow over a surface and $\delta_\mu H$ is the \emph{Bernoulli function} (the \emph{stagnation enthalpy} of chapter~\ref{ch:c25}).
+(\cref{eq:ph2-enthalpy,eq:ph2-gibbs2}; the derivatives are those of \cref{eq:ph2-htvar}). Physically $\delta_{\tilde v}H$ is the mass flux through a surface and $\delta_\mu H$ is the \emph{Bernoulli function} (the \emph{stagnation enthalpy} of chapter~\ref{ch:c25}).
 
 \begin{definition}[New concepts: off-shell and on-shell power]\label{def:ns-shell}
 \phNS{Sec.~4} The expression \cref{eq:ns-offshell} is the \emph{off-shell} power: it uses only the functional $H$, its energy variables and the chain rule, not the equations of motion. The \emph{on-shell} power is what one gets by substituting the equations of motion \cref{eq:ns-mom} and \cref{eq:ns-cont} for $\dot{\tilde v}$ and $\dot\mu$ in \cref{eq:ns-offshell}. (The words are borrowed from the vocabulary of field theory, where a quantity is ``on shell'' when the equations of motion hold.) The key step in identifying the elements of a port-Hamiltonian description is to equate the off-shell with the on-shell expression of $\dot H$; the Stokes--Dirac structure is defined on the basis of this distinction. The two are equal for dissipative systems only because the equations of motion are \emph{not} those that $H$ alone would generate.
@@ -383,14 +383,14 @@ To compare with the Laplacian that appears everywhere in the Navier--Stokes equa
 \begin{equation}\label{eq:ns-ricci}
   {*_2}\phdn{*_2}\phL vg=\Delta_R\tilde v,\qquad\Delta_R\tilde v:=\Delta\tilde v+2\phRic(v),
 \end{equation}
-where $\Delta_R$ is the \emph{Ricci Laplacian}, $\Delta=-({*}\phd{*}\phd+\phd{*}\phd{*})$ is the \emph{Hodge Laplacian} on forms, and $\phRic:\Gamma(TM)\to\Omega^1(M)$ is the Ricci tensor, a $(0,2)$ tensor field encoding curvature, completely determined by $g$ (proof in Gilbert--Kanso). The incompressible homogeneous ($\rho=1$) equations on a Riemannian manifold are then \phNS{eq.~(37)}
+where $\Delta_R$ is the \emph{Ricci Laplacian}, $\Delta=\phd{*}\phd{*}-{*}\phd{*}\phd$ (for $1$-forms and $n=3$; the paper prints $-({*}\phd{*}\phd+\phd{*}\phd{*})$, which is not the Laplacian: on flat space it would be minus $\operatorname{rot}\operatorname{rot}$ minus $\operatorname{grad}\operatorname{div}$) is the \emph{Hodge Laplacian} on forms, and $\phRic:\Gamma(TM)\to\Omega^1(M)$ is the Ricci tensor, a $(0,2)$ tensor field encoding curvature, completely determined by $g$ (proof in Gilbert--Kanso). The incompressible homogeneous ($\rho=1$) equations on a Riemannian manifold are then \phNS{eq.~(37)}
 \begin{equation}\label{eq:ns-inc}
   \dot{\tilde v}+\phd(\tfrac12\iota_v\tilde v)+\iota_v\phd\tilde v+\phd p=\kappa\bigl(\Delta\tilde v+2\phRic(v)\bigr),
 \end{equation}
 which is the familiar vector-calculus form once the manifold is flat Euclidean space ($\phRic=0$), with the Hodge Laplacian read as the Laplacian on the components. There, the averaging around a point is an averaging over a sphere of dimension $n-1$ with radius tending to zero. The result agrees with many versions of the incompressible Navier--Stokes equations on manifolds derived from operator theory alone (Chan et al., Kobayashi--Nomizu).
 
 \begin{coursenote}[\cref{eq:ns-ricci} needs $\phdiv v=0$; the compressible rewriting below]
-In the paper, \cref{eq:ns-ricci} is stated as an identity and used next also with $\rho$ and $\lambda$. By the Weitzenb\"ock formula, $({*_2}\phdn{*_2}\phL vg)_j=\nabla^i(\nabla_i\tilde v_j+\nabla_j\tilde v_i)=\nabla^i\nabla_i\tilde v_j+\nabla_j\phdiv v+\phRic_{ji}v^i$, which gives $\Delta_R\tilde v+\phd\phdiv v$ (with the paper's sign of $\Delta$, negative semi-definite, so that on flat space $\Delta=\sum\partial_i^2$); so, by this check, the identity as printed holds for $\phdiv v=0$ only, and the compressible version carries one more term $\phd(\phdiv v)=\phd{*}\phd{*}\tilde v$. I have not checked this against Gilbert--Kanso. If so, the factor $(\kappa-\lambda)$ in the next equation should read $-\lambda$ (the gradient of the divergence then enters with coefficient $\lambda+\kappa$, the classical $(\lambda+\mu_s)\nabla\nabla\!\cdot\!v$ of compressible flow).
+In the paper, \cref{eq:ns-ricci} is stated as an identity and used next also with $\rho$ and $\lambda$. By the Weitzenb\"ock formula, $({*_2}\phdn{*_2}\phL vg)_j=\nabla^i(\nabla_i\tilde v_j+\nabla_j\tilde v_i)=\nabla^i\nabla_i\tilde v_j+\nabla_j\phdiv v+\phRic_{ji}v^i$, which gives $\Delta_R\tilde v+\phd\phdiv v$ (with the paper's sign of $\Delta$, negative semi-definite, so that on flat space $\Delta=\sum\partial_i^2$); so, by this check, the identity as printed holds for $\phdiv v=0$ only, and the compressible version carries one more term $\phd(\phdiv v)=\phd{*}\phd{*}\tilde v$. I have not checked this against Gilbert--Kanso. If so, the factor $(\kappa-\lambda)$ in the next equation should read $-(\lambda+2\kappa)$: the viscous force is $\kappa\nabla^2v+(\lambda+\kappa)\nabla\nabla\!\cdot\!v$, the classical form for compressible flow, and $\nabla^2v$ is grad div minus rot rot.
 \end{coursenote}
 
 As a further form, the paper rewrites the momentum equation, using \cref{eq:ns-ricci}, as \phNS{eq.~(38)}
@@ -405,12 +405,13 @@ Moving $\frac{\kappa-\lambda}{\rho}$ inside $\phd(\ldots)$ in \cref{eq:ns-mom3} 
 
 An advantage of the velocity representation is that the equation for the vorticity $2$-form $\omega:=\phd\tilde v$ (the analogue of the curl, closed by definition) follows by taking the exterior derivative of the velocity equation. The result is \phNS{eq.~(39)}
 \begin{equation}\label{eq:ns-vort}
-  \dot\omega=-\phL v\omega-\nu\,\phd\Bigl(\frac{*\phd*\omega}{\rho}\Bigr)+\frac{2\,\phd\phRic(v)}\rho,
+  \dot\omega=-\phL v\omega-\nu\,\phd\Bigl(\frac{*\phd*\omega}{\rho}\Bigr)+\frac{2\kappa\,\phd\phRic(v)}\rho,
 \end{equation}
 which, in the incompressible homogeneous case, becomes \phNS{eq.~(40)}
 \[
-  \dot\omega=-\phL v\omega+\nu\,\Delta\omega+2\,\phd\phRic(v).
+  \dot\omega=-\phL v\omega+\nu\,\Delta\omega+2\nu\,\phd\phRic(v)
 \]
+[the factors $\kappa$ and $\nu$ in front of the curvature terms are missing in the paper; they follow from \cref{eq:ns-inc}].
 Hence only on a flat space the incompressible vorticity equation reduces to a pure advection--diffusion equation \phNS{eq.~(41)}
 \[
   \underbrace{\dot\omega+\phL v\omega}_{\text{advection}}=\underbrace{\nu\,\Delta\omega}_{\text{diffusion}}.
@@ -428,12 +429,12 @@ The second part of the section is an energy argument for why the geometric Stoke
 \]
 Using incompressibility and the formal self-adjointness of the Hodge Laplacian,
 \[
-  \dot H_{3\kappa}=-\kappa\int_M\bigl[\omega\wedge*\omega+*\tilde v\wedge2\phRic(v)\bigr]+\kappa\int_{\partial M}i^*(\tilde v\wedge*\omega),
+  \dot H_{3\kappa}=-\kappa\int_M\bigl[\omega\wedge*\omega-*\tilde v\wedge2\phRic(v)\bigr]+\kappa\int_{\partial M}i^*(\tilde v\wedge*\omega),
 \]
-where $\omega=\phd\tilde v$ is the vorticity. In this form one sees a dissipative term that depends explicitly on the curvature of the manifold, as observed experimentally in the literature cited by the paper (Debus et al.). Equating with the first computation gives the identity
+where $\omega=\phd\tilde v$ is the vorticity [the paper prints a plus in front of the curvature term, here and in the two identities below; the minus follows from the line above. Check: for a rigid motion of a closed manifold, $\phL vg=0$, both sides must vanish, and indeed $\int|\phd\tilde v|^2=2\int\phRic(v,v)$ then]. In this form one sees a dissipative term that depends explicitly on the curvature of the manifold, as observed experimentally in the literature cited by the paper (Debus et al.). Equating with the first computation gives the identity
 \begin{align*}
   &-\kappa\int_M\tfrac12\phdwp{\phL vg}{\phL vg}\phvol+\int_{\partial M}i^*(\mathcal T_\kappa\phdw v)\\
-  &\qquad=-\kappa\int_M\bigl[\omega\wedge*\omega+*\tilde v\wedge2\phRic(v)\bigr]+\kappa\int_{\partial M}i^*(\tilde v\wedge*\omega).
+  &\qquad=-\kappa\int_M\bigl[\omega\wedge*\omega-*\tilde v\wedge2\phRic(v)\bigr]+\kappa\int_{\partial M}i^*(\tilde v\wedge*\omega).
 \end{align*}
 The paper draws three conclusions.
 \begin{enumerate}
@@ -457,7 +458,7 @@ For constant $\omega$ one has $\phd{*}\omega=0$, hence $\phd(\tilde v\wedge*\ome
 \setcounter{enumi}{2}
   \item On a closed manifold $\partial M=\emptyset$ one obtains the kinematic identity
   \[
-    \tfrac12\int_M\phdwp{\phL vg}{\phL vg}\phvol=\int_M\bigl[\omega\wedge*\omega+*\tilde v\wedge2\phRic(v)\bigr],
+    \tfrac12\int_M\phdwp{\phL vg}{\phL vg}\phvol=\int_M\bigl[\omega\wedge*\omega-*\tilde v\wedge2\phRic(v)\bigr],
   \]
   where, the paper adds, the fact that the manifold is closed implies $\phRic\neq0$.
 \end{enumerate}
@@ -481,7 +482,7 @@ The paper concludes the section: it is of utmost importance to start with the co
   \dot H&=\int_M\delta_{\tilde v}H\wedge\Bigl[\underbrace{-\phd(\tfrac12*(\tilde v\wedge*\tilde v))}_{H_2}\underbrace{-\iota_v\phd\tilde v}_{H_1}\underbrace{-\phd h}_{H_2}\\
   &\hspace{4em}+\underbrace{\tfrac{{*_2}\phdn\mathcal T}{*\mu}}_{H_3}\Bigr]+\delta_\mu H\wedge\underbrace{(-\phd(*\mu*\tilde v))}_{H_2}.
 \end{align*}
-\emph{The term $\dot H_1$.} With $\iota_v\phd\tilde v={*}({*}\phd\tilde v\wedge\tilde v)$ put $\dot H_1:=-\int_M\delta_{\tilde v}H\wedge*(*\phd\tilde v\wedge\tilde v)$. By \cref{eq:ns-varder} and the identity $*\alpha\wedge\beta=(-1)^n\alpha\wedge*\beta$ for $k$-forms, $\dot H_1=(-1)^n\int_M(*\mu)\,\tilde v\wedge*\phd\tilde v\wedge\tilde v=0$, since $\tilde v\wedge\tilde v=0$.
+\emph{The term $\dot H_1$.} With $\iota_v\phd\tilde v={*}({*}\phd\tilde v\wedge\tilde v)$ put $\dot H_1:=-\int_M\delta_{\tilde v}H\wedge*(*\phd\tilde v\wedge\tilde v)$. By \cref{eq:ns-varder} and the identity $*\alpha\wedge\beta=(-1)^{k(n-k)}\alpha\wedge*\beta$ for $k$-forms (the paper has the exponent $n$), $\dot H_1=\pm\int_M(*\mu)\,\tilde v\wedge*\phd\tilde v\wedge\tilde v=0$, since $\tilde v\wedge\tilde v=0$.
 
 \emph{The term $\dot H_2$.} Put $\dot H_2:=-\int_M\bigl[\delta_{\tilde v}H\wedge\phd(*(\tfrac12\tilde v\wedge*\tilde v)+h)+\delta_\mu H\wedge\phd(*\mu*\tilde v)\bigr]$. Insert \cref{eq:ns-varder}, distribute $\phd$ over the wedge product and use Stokes' theorem: only a surface term remains \phNS{eq.~(A2)},
 \[
@@ -531,9 +532,10 @@ the four terms being the total energy advected by the macroscopic velocity, the 
 \]
 which completes momentum and continuity. The missing constitutive relation is Fourier's law \phNS{eq.~(B3)}
 \[
-  Q=k*\phd T,
+  Q=-k*\phd T
 \]
-with $T$ the temperature field and $k$ the heat conductivity. The total energy $H_t$ is \emph{not} the Hamiltonian $H$ used for the port-Hamiltonian model, which contains only the recoverable energy (the paper writes: the Gibbs free energy): on a manifold without boundary \cref{eq:ns-offshell} gives $\dot H\le0$, while $\dot H_t=0$. $H_t$ is the sum of the kinetic energy $K=\int_M\mathcal K$, $\mathcal K=\frac12*\mu(\tilde v\wedge*\tilde v)$, the same as in $H$, and an internal energy $U_i=\int_M\mathcal U(V,S)$, a function of the extensive variables \emph{massic volume} $V:=*(\frac1\rho)$ and \emph{entropy} $S$, both $3$-forms in the paper. At thermodynamic equilibrium the Gibbs relation holds \phNS{eq.~(B4)}
+(the paper prints no minus; heat flows from hot to cold, and only so is $\sigma_T\ge0$ below),
+with $T$ the temperature field and $k$ the heat conductivity. The total energy $H_t$ is \emph{not} the Hamiltonian $H$ used for the port-Hamiltonian model, which contains only the recoverable energy (the paper writes: the Gibbs free energy): on a manifold without boundary \cref{eq:ns-offshell} gives $\dot H\le0$, while $\dot H_t=0$. $H_t$ is the sum of the kinetic energy $K=\int_M\mathcal K$, $\mathcal K=\frac12*\mu(\tilde v\wedge*\tilde v)$, the same as in $H$, and an internal energy $U_i=\int_M\mathcal U(V,S)$, a function of the extensive variables \emph{massic volume} $V$ (printed as $V:=*(\frac1\rho)$; the equations below hold for the volume form itself, $V=\phvol$) and \emph{entropy} $S$, both $3$-forms in the paper. At thermodynamic equilibrium the Gibbs relation holds \phNS{eq.~(B4)}
 \[
   T\,\delta S=\delta\mathcal U+p\,\delta V,
 \]

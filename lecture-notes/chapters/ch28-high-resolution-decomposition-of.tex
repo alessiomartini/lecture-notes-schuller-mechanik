@@ -39,7 +39,7 @@ The technical reasoning starts from the observation that every canonical Hamilto
 \begin{equation}\label{eq:hr-introfac}
   M=Q_1\times\dots\times Q_N
 \end{equation}
-of more than one lower-dimensional smooth manifold. For the $2$-torus this is possible and unique, $T^2=S^1\times S^1$; for the $2$-sphere there is no factorisation and hence no higher-resolution reformulation. If $M$ carries a Riemannian structure $g$, as is routine in order to write kinetic terms, such decompositions become rigid: for complete Riemannian manifolds the de Rham decomposition goes down to irreducible factors, uniquely, except for a possible Euclidean factor which can be decomposed in infinitely many different ways (the paper cites de Rham 1952 and Eschenburg--Heintze 1998).
+of more than one lower-dimensional smooth manifold. For the $2$-torus this is possible and unique, $T^2=S^1\times S^1$; for the $2$-sphere there is no factorisation and hence no higher-resolution reformulation. If $M$ carries a Riemannian structure $g$, as is routine in order to write kinetic terms, such decompositions become rigid: for complete, simply connected Riemannian manifolds the de Rham decomposition goes down to irreducible factors, uniquely, except for a possible Euclidean factor which can be decomposed in infinitely many different ways (the paper cites de Rham 1952 and Eschenburg--Heintze 1998).
 
 Using canonical constructions on product manifolds (Yoshimura--Marsden), the paper shows that \emph{any} factorisation \eqref{eq:hr-introfac}, irrespective of uniqueness or full irreducibility, gives a generic factor of $2^N-1$ in structural resolution: a network of up to $2^N-1$ energy storages interconnected by a purely topologically determined routing structure for the energy flows. This exponential increase is tamed only when one starts from an insufficiently generic Hamiltonian, which makes some storages effectively vanish. So: the \emph{topology} of the configuration space fixes the maximally attainable resolution, the \emph{degeneracies of the Hamiltonian} fix by how much it is reduced. The construction uses splitting and merging operations on spaces and structures and ``a subtle use of bundles with overlapping base spaces''; but the result is a simple recipe that can be applied directly.
 
@@ -129,7 +129,7 @@ is \emph{equivalent} to the Hamiltonian equation \eqref{eq:hr-ham}. Note that $\
 \begin{theorem}[Two salient properties of the Dirac structure]\label{thm:hr-dirprops}
 \phKS{Sec.~2.3, eq.~(11)} The Dirac structure \eqref{eq:hr-lowresD} satisfies
 \begin{equation}\label{eq:hr-Dprops}
-  \dim\mathscr D=\tfrac12\hrrank\bigl(T^*T^*M\oplus TT^*M\bigr)\qquad\text{and}\qquad e(f)=0\ \text{ for all }(e,f)\in\mathscr D.
+  \hrrank\mathscr D=\tfrac12\hrrank\bigl(T^*T^*M\oplus TT^*M\bigr)\qquad\text{and}\qquad e(f)=0\ \text{ for all }(e,f)\in\mathscr D.
 \end{equation}
 \end{theorem}
 \begin{proof}
@@ -338,7 +338,7 @@ which expresses the gradient of $H$ in terms of the gradients of the whole famil
 \begin{equation}\label{eq:hr-xii-x}
   x_i=s^{T^*Q}_i\circ S^{Q\times}\circ x,
 \end{equation}
-so that all the $x_i$ together carry precisely the information of the single $x$. Since $s^{T^*Q}_i\circ S^{Q\times}$ is easily seen to be injective, \eqref{eq:hr-xii-x} imposes no restriction on the genericity of $x_i$ for any particular $i$: viewed \emph{on its own}, the storage curve $x_i$ is generic as long as $x$ is.
+so that all the $x_i$ together carry precisely the information of the single $x$. Since $s^{T^*Q}_i\circ S^{Q\times}$ is easily seen to be surjective (the paper says injective, but it is a projection), \eqref{eq:hr-xii-x} imposes no restriction on the genericity of $x_i$ for any particular $i$: viewed \emph{on its own}, the storage curve $x_i$ is generic as long as $x$ is.
 
 \begin{coursenote}[The domain of the storage curves]
 The diagram \phKS{eq.~(33)} writes the curves as $x_i:\mathbb R\to T^*Q_1\times\dots\times T^*Q_N$ with the full product in the middle; by (a), \eqref{eq:hr-xii-x} and the port space \eqref{eq:hr-highresport}, the curve $x_i$ and the function $H_i$ live on $X_i=T^*Q_{i_1}\times\dots\times T^*Q_{i_r}$ (the introduction says so). Read the middle term of the diagram as $X_i$.

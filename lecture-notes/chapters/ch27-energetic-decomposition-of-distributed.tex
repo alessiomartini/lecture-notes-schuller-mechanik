@@ -251,7 +251,7 @@ the advective effects are factored out at the level of the power balance, and on
 
 \section{Port-Hamiltonian formulation of fluid-structure interaction}\label{sec:md-fsi}
 
-\phMD{Sec.~4} The application is a rigid body immersed in an incompressible viscous fluid, modelled as two open systems interconnected through the moving boundary of the body. Let $\phV\subset\mathbb R^n$ be the \emph{control volume} (with the Euclidean metric and volume form; physical flows have $n\in\{2,3\}$), $\phB:=\mathcal B(t)\subset\phV$ the closed connected subset occupied by the body at time $t$, and $\phF:=\phV\setminus\phB$ the fluid domain. The $(n-1)$-manifolds $\partial\phV$ and $\partial\phB$ have outward orientation, so that as boundary of the fluid domain $\partial\phF=\partial\phV\cup\partial\phB$ with $\partial\phB$ carrying the opposite orientation (the paper notes it is better to say $\partial\phF=\partial\phV+\partial\phB$ as chains). Two inclusions $i_b:\partial\phB\to\phB\subset\phV$ and $i_f:\partial\phF\to\phF\subset\phV$ send the boundary points to the common ambient space, and $\phptr_b,\phptr_f$ denote the partial traces with respect to them. The body is a differentiable surface ($n=3$) or curve ($n=2$); fluid particles may enter and leave $\phV$, but the points of the body stay inside it for all times, so that the topology of $\phF$ does not change.
+\phMD{Sec.~4} The application is a rigid body immersed in an incompressible viscous fluid, modelled as two open systems interconnected through the moving boundary of the body. Let $\phV\subset\mathbb R^n$ be the \emph{control volume} (with the Euclidean metric and volume form; physical flows have $n\in\{2,3\}$), $\phB:=\mathcal B(t)\subset\phV$ the closed connected subset occupied by the body at time $t$, and $\phF:=\phV\setminus\phB$ the fluid domain. The $(n-1)$-manifolds $\partial\phV$ and $\partial\phB$ have outward orientation, so that as boundary of the fluid domain $\partial\phF=\partial\phV\cup\partial\phB$ with $\partial\phB$ carrying the opposite orientation (the paper notes it is better to say $\partial\phF=\partial\phV+\partial\phB$ as chains). Two inclusions $i_b:\partial\phB\to\phB\subset\phV$ and $i_f:\partial\phF\to\phF\subset\phV$ send the boundary points to the common ambient space, and $\phptr_b,\phptr_f$ denote the partial traces with respect to them. The boundary of the body is a differentiable surface ($n=3$) or curve ($n=2$); fluid particles may enter and leave $\phV$, but the points of the body stay inside it for all times, so that the topology of $\phF$ does not change.
 
 \begin{coursenote}[The inclusion $i_f$]
 The paper defines $i_f$ on the whole of $\partial\phF$, but uses $\phptr_f$ only for the part $\partial\phV$ (the port $e_{\partial3}$ lives on $\partial\phV$, in $\Omega^1(\phV)\otimes_{i_f}\Omega^{n-1}(\partial\phV)$), while $\partial\phB$ is treated with $\phptr_b$. The chapter reads $i_f$ as the inclusion of $\partial\phV$ into $\phV$.
@@ -327,12 +327,12 @@ The last component is the Stokes--Dirac structure $\mathcal D_{\mathrm f}$, an i
 This is \cref{eq:ph2-inc1,eq:ph2-inc2} of chapter~\ref{ch:c25} with the shear force of \cref{eq:ns-inc} of chapter~\ref{ch:c26}.
 
 \begin{coursenote}[Sign of the viscous term in \cref{eq:md-pde1}]
-For a divergence-free field the Hodge Laplacian of chapter~\ref{ch:c26} is $\Delta\tilde v=-(*\phd*\phd+\phd*\phd*)\tilde v=-*\phd*\phd\tilde v$, and the viscous force of the incompressible Navier--Stokes equations is $+\kappa\Delta\tilde v/\rho$ (with $\mathrm{Ric}=0$ in the flat control volume, \cref{eq:ns-inc} with $\rho=1$). So the term as printed, with $+\kappa*\phd*\phd\tilde v$, has the opposite sign to the one obtained from \cref{eq:ns-inc}; unless the paper uses the opposite sign convention for $\Delta$ or for $*$ on $2$-forms, this is a sign slip, which does not affect any other formula of the section (which are balances).
+For a divergence-free field the Hodge Laplacian of chapter~\ref{ch:c26} is for $n=3$ $\Delta\tilde v=-*\phd*\phd\tilde v$, and the viscous force of the incompressible Navier--Stokes equations is $+\kappa\Delta\tilde v/\rho$ (with $\mathrm{Ric}=0$ in the flat control volume, \cref{eq:ns-inc} with $\rho=1$). So the term as printed, with $+\kappa*\phd*\phd\tilde v$, has for $n=3$ the opposite sign to the one obtained from \cref{eq:ns-inc} (for $n=2$ the printed sign is right, because there $\Delta\tilde v=+*\phd*\phd\tilde v$); unless the paper uses the opposite sign convention for $\Delta$ or for $*$ on $2$-forms, this is a sign slip, which does not affect any other formula of the section (which are balances).
 \end{coursenote}
 
 The structure encodes the power balance \phMD{Sec.~4.1, eq.~(38)}
 \[
-  -\int_{\phF}\bigl(\delta_{x_{\mathrm f}}H_{\mathrm f}\wedge\dot x_{\mathrm f}-e_r\phdw f_r\bigr)+\int_{\partial\phB}e_{\partial2}\phdw f_{\partial2}+\int_{\partial\phV}e_{\partial3}\phdw f_{\partial3}=0,
+  -\int_{\phF}\bigl(\delta_{x_{\mathrm f}}H_{\mathrm f}\wedge\dot x_{\mathrm f}+e_r\phdw f_r\bigr)+\int_{\partial\phB}e_{\partial2}\phdw f_{\partial2}+\int_{\partial\phV}e_{\partial3}\phdw f_{\partial3}=0,
 \]
 which with \eqref{eq:md-hdotf} and the definitions of the boundary ports becomes \phMD{Sec.~4.1, eq.~(39)}
 \begin{align}
@@ -342,7 +342,7 @@ which with \eqref{eq:md-hdotf} and the definitions of the boundary ports becomes
 The kinetic energy of the fluid changes by the power supplied through the moving boundary and the fixed one, minus the viscous dissipation, hence the inequality.
 
 \begin{coursenote}[Slips in the printed equations (38) and (39)]
-In both equations the boundary pairings are printed as $e_{\partial i}\phdw e_{\partial i}$, evidently $e_{\partial i}\phdw f_{\partial i}$. In the last integral of (39) the paper prints $\phptr_f(\mathcal H_{\mathrm f}-\mathcal T)$; with $e_{\partial3}=\phptr_f(\mathcal T-\mathcal H_{\mathrm f})$ as in \eqref{eq:md-port3} and the flux \eqref{eq:md-flux}, the sign is $\mathcal T-\mathcal H_{\mathrm f}$, as written in \eqref{eq:md-hdotbal}. On $\partial\phB$ the orientation is the opposite one and $\mathcal H_{\mathrm f}-\mathcal T$ is right.
+In both equations the boundary pairings are printed as $e_{\partial i}\phdw e_{\partial i}$, evidently $e_{\partial i}\phdw f_{\partial i}$. In (38) the paper prints a minus in front of $e_r\phdw f_r$; the plus is needed to get (39) and a dissipation with the right sign. In the last integral of (39) the paper prints $\phptr_f(\mathcal H_{\mathrm f}-\mathcal T)$; with $e_{\partial3}=\phptr_f(\mathcal T-\mathcal H_{\mathrm f})$ as in \eqref{eq:md-port3} and the flux \eqref{eq:md-flux}, the sign is $\mathcal T-\mathcal H_{\mathrm f}$, as written in \eqref{eq:md-hdotbal}. On $\partial\phB$ the orientation is the opposite one and $\mathcal H_{\mathrm f}-\mathcal T$ is right.
 \end{coursenote}
 
 \begin{remark}[Remark~4 of the paper: causality of the ports]\label{rem:md-causality}
@@ -388,7 +388,7 @@ where $p$ is in $\Psi_{\mathrm b}$, $\mathcal I\in\mathbb R^{6\times6}$ is the c
 \end{equation}
 shows $\dot x_{\mathrm b}$ and $\partial_{x_{\mathrm b}}H_{\mathrm b}$ as flow and effort of the storage, with, \phMD{Sec.~4.2, eqs.~(45), (46)},
 \[
-  \partial_hH_{\mathrm b}=(0,mg)\in T^*_RSO(3)\times T_\xi\mathbb R\cong T_h^*SE(3),\qquad\partial_pH_{\mathrm b}=\mathcal I^{-1}p=:T^{\mathrm b}\in\mathfrak{se}(3),
+  \partial_hH_{\mathrm b}=(0,mg)\in T^*_RSO(3)\times T^*_\xi\mathbb R^3\cong T_h^*SE(3),\qquad\partial_pH_{\mathrm b}=\mathcal I^{-1}p=:T^{\mathrm b}\in\mathfrak{se}(3),
 \]
 the twist of $\Psi_{\mathrm b}$ with respect to $\Psi_{\mathrm v}$, expressed in $\Psi_{\mathrm b}$.
 
@@ -401,7 +401,7 @@ where $W^{\mathrm b}\in\mathfrak{se}^*(3)$ is the external wrench (generalised f
 \[
   \mathcal J(p)=\begin{pmatrix}\tilde p_\omega&\tilde p_v\\\tilde p_v&0\end{pmatrix}
 \]
-is skew-symmetric. The map $\chi_h:\mathfrak{se}(3)\to T_hSE(3)$ turns a twist into a tangent vector, $\dot h=\chi_h(T^{\mathrm b})=(\dot R,\dot\xi)=(R\omega^{\mathrm b},Rv^{\mathrm b})$, and the dual map $\chi_h^*:T^*_hSE(3)\to\mathfrak{se}^*(3)$ is defined implicitly by \phMD{Sec.~4.2, eq.~(49)}
+is skew-symmetric. The map $\chi_h:\mathfrak{se}(3)\to T_hSE(3)$ turns a twist into a tangent vector, $\dot h=\chi_h(T^{\mathrm b})=(\dot R,\dot\xi)=(R\tilde\omega^{\mathrm b},Rv^{\mathrm b})$, and the dual map $\chi_h^*:T^*_hSE(3)\to\mathfrak{se}^*(3)$ is defined implicitly by \phMD{Sec.~4.2, eq.~(49)}
 \begin{equation}\label{eq:md-chi}
   \langle\chi_h^*(\Gamma_h)|T\rangle_{\mathfrak{se}(3)}=\langle\Gamma_h|\chi_h(T)\rangle_{T_hSE(3)}\qquad\forall T\in\mathfrak{se}(3),\ \Gamma_h\in T_h^*SE(3).
 \end{equation}
@@ -493,7 +493,7 @@ To check that the constraints describe the whole system correctly, the paper com
 \begin{theorem}[Theorem~2 of the paper: the wrench of the fluid on the body]\label{thm:md-wrench}
 \phMD{Sec.~4.3, Theorem~2} Let $W^{\mathrm v}=\phi_t^*(\alpha_\partial)=\phi_t^*\bigl(\phptr_b(-*p+\mathcal T_\kappa)\bigr)\in\mathfrak{se}^*(3)$, with $\tau,f\in\mathbb R^3$ its torque and force parts. Let $\boldsymbol n$ (components $n^i$) be the normal field of $\partial\phB$ and $\mu_{\mathrm{vol}}^{\partial\mathcal B}$ the induced volume form on the $(n-1)$-manifold $\partial\phB$. Then the components of $\tau$ and $f$ are
 \begin{align*}
-  f_i&=\int_{\partial\phB}(-p\,\delta_{ij}+\sigma_{ij})\,n^i\,\mu_{\mathrm{vol}}^{\partial\mathcal B},\\
+  f_j&=\int_{\partial\phB}(-p\,\delta_{ij}+\sigma_{ij})\,n^i\,\mu_{\mathrm{vol}}^{\partial\mathcal B},\\
   \tau_i&=\int_{\partial\phB}(-p\,\delta_{ij}+\sigma_{ij})\,\tilde q^i{}_kn^k\,\mu_{\mathrm{vol}}^{\partial\mathcal B},
 \end{align*}
 with $\delta_{ij}$ the Kronecker symbol and $\sigma_{ij}$ the components of the Cauchy stress in Euclidean space, related to \eqref{eq:md-tlamkap} by $\mathcal T_\kappa=*_2\sigma$, with $\sigma$ seen as a covector-valued $1$-form.

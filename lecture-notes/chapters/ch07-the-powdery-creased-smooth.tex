@@ -22,7 +22,7 @@ connection coefficients, homework: the curve is an autoparallel).\\
 \begin{reading}[Where this lecture sits in the other notes]
 \emph{Geometric Anatomy}: lectures 4 to 7 (topological spaces and the induced topology, topological manifolds, charts and
 atlases, smooth atlases and maximal atlases; the same examples with the sphere). The tensor field and the connection of the
-last two sections are used again in \cref{ch:c06} and in the lectures on connections of the other set.
+last two sections build on \cref{ch:c06} and are used again and in the lectures on connections of the other set.
 \end{reading}
 
 % ==================================================================
@@ -383,7 +383,7 @@ transform as $g_{(y)ab}=\dfrac{\partial x^i}{\partial y^a}\dfrac{\partial x^j}{\
 $Y^b_{(y)}=\dfrac{\partial y^b}{\partial x^n}Y^n_{(x)}$. Then in $g_{(y)ab}X^a_{(y)}Y^b_{(y)}$ each Jacobian pair $\dfrac{\partial x^i}{\partial y^a}\dfrac{\partial y^a}{\partial x^m}$ gives a Kronecker
 delta $\delta^i{}_m$ (\cref{thm:tf-inverse}), and one gets $g_{(x)mn}X^m_{(x)}Y^n_{(x)}$: the same expression in the other system \ts{7}{1}{1:27:34}.
 \end{proof}
-So the four numbers at each point define \emph{an inner product}: in a linear vector space with a basis one has an inner product, and now on our smooth manifold
+So the four numbers at each point define \emph{an inner product} [if the matrix is symmetric and positive definite, as it is here]: in a linear vector space with a basis one has an inner product, and now on our smooth manifold
 there is a tangent space at each point, and in each tangent space an inner product given by $g$ \ts{7}{1}{1:29:05}.
 Confusion arises from the habit of writing the inner product of vectors as $v^1w^1+\dots+v^dw^d$: this definition has a serious problem; it is fine in a
 vector space and for a fixed basis, but it corresponds to the components $(\begin{smallmatrix}1&0\\0&1\end{smallmatrix})$ of $g$, and under a change of coordinates this
@@ -460,7 +460,7 @@ $\Gamma^a{}_{bc}=\Gamma^a{}_{cb}$ means there are not eight independent function
 \begin{intuition}[Metric versus connection]
 A metric measures: if the length of a tangent vector can be computed, the length of a whole curve follows by integration (later). A linear connection says how to ``follow one's nose'':
 which are the straightest curves. Given a metric one can pick out the shortest curves; given a connection one picks out the straightest. This particular construction of $\Gamma$ from $g$ is special:
-it makes the straightest curves also the shortest ones. ``You do not have to do this; but if you do, the shortest curves are the straightest ones; one may want that; I only tell you the background''
+it makes the straightest curves also the shortest ones [locally: a great-circle arc longer than half the circle is straightest but not shortest]. ``You do not have to do this; but if you do, the shortest curves are the straightest ones; one may want that; I only tell you the background''
 \ts{7}{1}{1:50:25}.
 \end{intuition}
 

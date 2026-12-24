@@ -129,7 +129,7 @@ component functions of a vector field? ``I have said already that it goes wrong'
 Under a change to a chart $(V,y)$, the components \eqref{eq:cf-naive} transform as
 \begin{align*}
   \bigl(\nabla^{\text{naive}}_XY\bigr)^a_{(y)}
-  &=\frac{\partial y^a}{\partial x^q}\,\bigl(\nabla^{\text{naive}}_XY\bigr)^q_{(x)}\
+  &=\frac{\partial y^a}{\partial x^q}\,\bigl(\nabla^{\text{naive}}_XY\bigr)^q_{(x)}\\
   &\quad+\frac{\partial^2 y^a}{\partial x^m\partial x^q}\,X^m_{(x)}\,Y^q_{(x)} ,
 \end{align*}
 so they are the components of a vector field only if the second term vanishes, which in general it does not.
@@ -233,7 +233,7 @@ can get such objects \ts{6}{1}{45:41}. There are two ways, as we had already for
         $\Gamma=0$ in a whole chart region, the region is flat, as above; if this is not possible (``by far the more frequent
         case'') the manifold is not flat; we come back to this \ts{6}{1}{47:46}.
   \item \textbf{Construct} them: from tensor fields. ``Believe it or not, one can even define them from tensor fields; one of the
-        most famous methods is from a \emph{symmetric $(0,2)$ tensor field}'' (this is problem sheet~5, exercise~2; one must then
+        most famous methods is from a \emph{symmetric $(0,2)$ tensor field}'' [which must also be non-degenerate] (this is problem sheet~5, exercise~2; one must then
         check that the behaviour \eqref{eq:cf-gamma-trafo} really holds) \ts{6}{1}{48:27}.
 \end{enumerate}
 \begin{aside}[Why $\Gamma$ matters: the link with the naive derivative]
@@ -307,7 +307,7 @@ Schuller renames them on the board: ``this happens to everybody'' \ts{6}{1}{1:07
 Collecting all terms,
 \begin{align*}
   (\nabla_XY)^a_{(y)}
-  &=\frac{\partial y^a}{\partial x^q}\Bigl[\bigl(\nabla^{\text{naive}}_XY\bigr)^q_{(x)}+\Gamma^q{}_{rs}{}_{(x)}Y^r_{(x)}X^s_{(x)}\Bigr]\
+  &=\frac{\partial y^a}{\partial x^q}\Bigl[\bigl(\nabla^{\text{naive}}_XY\bigr)^q_{(x)}+\Gamma^q{}_{rs}{}_{(x)}Y^r_{(x)}X^s_{(x)}\Bigr]\\
   &\quad+\Bigl[\frac{\partial^2y^a}{\partial x^s\partial x^r}\\
   &\qquad+\frac{\partial y^a}{\partial x^q}\frac{\partial^2x^q}{\partial y^b\partial y^c}\frac{\partial y^b}{\partial x^r}\frac{\partial y^c}{\partial x^s}\Bigr]Y^r_{(x)}X^s_{(x)} .
 \end{align*}
@@ -334,7 +334,7 @@ would like to differentiate with respect to $y$: express $\partial/\partial x^s=
   +\frac{\partial x^q}{\partial y^b}\frac{\partial^2y^b}{\partial x^s\partial x^r}=0 .
 \]
 Multiply by $\partial y^a/\partial x^q$ and sum over $q$: the second term becomes $\delta^a{}_b\,\partial^2y^b/\partial x^s\partial x^r$, so
-the identity is exactly $R=0$ \ts{6}{1}{1:15:47}. (In the lecture the steps are done with $\partial/\partial x^m$ and a multiplication by
+the identity says exactly that the bracket in the second and third line vanishes \ts{6}{1}{1:15:47}. (In the lecture the steps are done with $\partial/\partial x^m$ and a multiplication by
 $\partial y^b/\partial x^v$; one ends in the same identity. ``Replace the indices, check there is no collision, and the whole second line
 disappears'' \ts{6}{1}{1:16:51}.)
 

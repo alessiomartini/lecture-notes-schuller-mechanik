@@ -261,7 +261,7 @@ The overall Stokes--Dirac structure of isentropic compressible flow, implementin
   \begin{pmatrix}f_{\tilde v}\\f_\mu\end{pmatrix}&=\begin{pmatrix}\phd e_\mu+\dfrac1{*\mu}\iota_{\hat e_{\tilde v}}\phd\tilde v\\\phd e_{\tilde v}\end{pmatrix},\\
   \begin{pmatrix}e_\partial\\f_\partial\end{pmatrix}&=\begin{pmatrix}0&1\\-1&0\end{pmatrix}\begin{pmatrix}\phtr{e_{\tilde v}}\\\phtr{e_\mu}\end{pmatrix},
 \end{align*}
-where the total storage port variables are $f_s=(f_{\tilde v},f_\mu)\in\phs^*$ and $e_s=(e_{\tilde v},e_\mu)\in\phs$; the bond space is $\mathcal B_{c,i}=\mathcal F_{c,i}\times\mathcal E_{c,i}$ with $\mathcal F_{c,i}=\Omega^1(M)\times\Omega^n(M)\times\Omega^0(\partial M)$ and $\mathcal E_{c,i}=\Omega^{n-1}(M)\times\Omega^0(M)\times\Omega^{n-1}(\partial M)$.
+where the total storage port variables are $f_s=(f_{\tilde v},f_\mu)\in\phs^*$ and $e_s=(e_{\tilde v},e_\mu)\in\phs$; the bond space is $\mathcal B_{c,i}=\mathcal F_{c,i}\times\mathcal E_{c,i}$ with $\mathcal F_{c,i}=\Omega^1(M)\times\Omega^n(M)\times\Omega^{n-1}(\partial M)$ and $\mathcal E_{c,i}=\Omega^{n-1}(M)\times\Omega^0(M)\times\Omega^0(\partial M)$ [the paper prints the two boundary spaces exchanged; here and in the two definitions below they are put right, since $f_\partial$ is an $(n-1)$-form and $e_\partial$ a function].
 \end{definition}
 The dynamics are recovered by setting $((-\dot{\tilde v},-\dot\mu),f_\partial,(\delta_{\tilde v}H_t,\delta_\mu H_t),e_\partial)\in\mathcal D_{c,i}$, which gives \phII{eqs.~(42), (43)}
 \begin{align}
@@ -314,7 +314,7 @@ With reference to Fig.~4 of the paper (not copied: top, the kinetic system augme
   \begin{pmatrix}e_d\\f_{si}\end{pmatrix}&=\begin{pmatrix}0&\tilde\varphi_{(\mu,s)}^*\\-\tilde\varphi_{(\mu,s)}&0\end{pmatrix}\begin{pmatrix}f_d\\e_{si}\end{pmatrix},\\
   \begin{pmatrix}e_{\partial i}\\f_{\partial i}\end{pmatrix}&=\begin{pmatrix}1&0&0\\0&0&\phtr{*\mu}\end{pmatrix}\begin{pmatrix}\phtr{e_\mu}\\\phtr{e_s}\\\phtr{f_d}\end{pmatrix},
 \end{align*}
-where $f_{si}:=(f_\mu,f_s)\in\bar V^*=\Omega^n(M)\times\Omega^0(M)$, $e_{si}:=(e_\mu,e_s)\in\bar V=\Omega^0(M)\times\Omega^n(M)$, $(f_{\partial i},e_{\partial i})\in\Omega^0(\partial M)\times\Omega^{n-1}(\partial M)$ and $(e_d,f_d)\in\Omega^1(M)\times\Omega^{n-1}(M)$; the bond space $\mathcal B_{ad}$ is the product of these spaces of forms.
+where $f_{si}:=(f_\mu,f_s)\in\bar V^*=\Omega^n(M)\times\Omega^0(M)$, $e_{si}:=(e_\mu,e_s)\in\bar V=\Omega^0(M)\times\Omega^n(M)$, $(f_{\partial i},e_{\partial i})\in\Omega^{n-1}(\partial M)\times\Omega^0(\partial M)$ and $(e_d,f_d)\in\Omega^1(M)\times\Omega^{n-1}(M)$; the bond space $\mathcal B_{ad}$ is the product of these spaces of forms.
 \end{definition}
 The maps are defined for $\omega\in\phg$ and $(e_\mu,e_s)\in\bar V$ by \phII{eq.~(49)}
 \[
@@ -395,7 +395,7 @@ with the same boundary port variables \eqref{eq:ph2-htport}.
   \begin{pmatrix}f_{\tilde v}\\f_\mu\\f_s\end{pmatrix}&=\begin{pmatrix}\phd e_\mu+\dfrac1{*\mu}\iota_{\hat e_{\tilde v}}\phd\tilde v-\dfrac{*e_s}{*\mu}\,\phd s\\\phd e_{\tilde v}\\\dfrac1{*\mu}\iota_{\hat e_{\tilde v}}\phd s\end{pmatrix},\\
   \begin{pmatrix}e_\partial\\f_\partial\end{pmatrix}&=\begin{pmatrix}0&1&0\\-1&0&0\end{pmatrix}\begin{pmatrix}\phtr{e_{\tilde v}}\\\phtr{e_\mu}\\\phtr{e_s}\end{pmatrix},
 \end{align*}
-with total storage port variables $\bar f_s=(f_{\tilde v},f_\mu,f_s)\in\Omega^1(M)\times\Omega^n(M)\times\Omega^0(M)$ and $\bar e_s=(e_{\tilde v},e_\mu,e_s)\in\Omega^{n-1}(M)\times\Omega^0(M)\times\Omega^n(M)$. The bond space is $\mathcal B_{c,a}=\mathcal F_{c,a}\times\mathcal E_{c,a}$ with $\mathcal F_{c,a}=\Omega^1(M)\times\Omega^n(M)\times\Omega^0(M)\times\Omega^0(\partial M)$ and $\mathcal E_{c,a}=\Omega^{n-1}(M)\times\Omega^0(M)\times\Omega^n(M)\times\Omega^{n-1}(\partial M)$.
+with total storage port variables $\bar f_s=(f_{\tilde v},f_\mu,f_s)\in\Omega^1(M)\times\Omega^n(M)\times\Omega^0(M)$ and $\bar e_s=(e_{\tilde v},e_\mu,e_s)\in\Omega^{n-1}(M)\times\Omega^0(M)\times\Omega^n(M)$. The bond space is $\mathcal B_{c,a}=\mathcal F_{c,a}\times\mathcal E_{c,a}$ with $\mathcal F_{c,a}=\Omega^1(M)\times\Omega^n(M)\times\Omega^0(M)\times\Omega^{n-1}(\partial M)$ and $\mathcal E_{c,a}=\Omega^{n-1}(M)\times\Omega^0(M)\times\Omega^n(M)\times\Omega^0(\partial M)$.
 \end{definition}
 The dynamics of adiabatic flow are recovered by setting
 \[
