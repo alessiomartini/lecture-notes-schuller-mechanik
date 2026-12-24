@@ -43,10 +43,11 @@
 ## Decisioni e cose provate
 
 ## Content review (formulas recomputed, statements and references checked)
-- Chapters reviewed so far: 12.
+- Chapters reviewed so far: all (1-28), 2026-12-24. Slips of the lecturer or of the papers are corrected in square brackets, slips of the notes directly.
 
 ## Log
 - 2026-12-24: content review started; cross-references to the other sets corrected.
+- 2026-12-24: content review finished for all 28 chapters; every finding checked against the text (and the transcript where in doubt) before correcting.
 - 2026-12-22: layout back to A4, one column: no right column, examples/proofs inline, course notes (grey) and history (brown) as real PDF comments (margin icon, text in popup); scroll build dropped; abstract says how the notes were made.
 - 2026-12-13: full build (build.py all) of ch1-28 + appendix: main.log without Overfull, errors or undefined references (the Sources-table Overfull warnings reported earlier do not occur any more, nothing to fix); build/book.pdf has 47 long pages.
 - 2026-12-12: chapter 28 written (arXiv:2607.20740, Krhac-Schuller: trivial port-Hamiltonian reformulation, splitting/merging maps along M=Q_1x...xQ_N, bundle sum with overlapping bases, high-resolution storages, Dirac structure D_N and maps mu_n/sigma_i, refinement into D_omega_n, D_i and D_int; added not in the paper and marked: proofs of the inverse/rank statements, energy property, N=2/N=3 example; paper slips flagged in course notes: sum range and variable names in D_int, r<=2, x_{i_r} typos, domain of the storage curves, condition (b) not operational).

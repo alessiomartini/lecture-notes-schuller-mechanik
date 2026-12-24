@@ -38,7 +38,7 @@ Schuller is back (the lecture is his; the previous one was given by his substitu
   \begin{scope}[xshift=7cm]
     \fill (0,0) circle (2pt); \draw[thick] (-0.4,0) -- (0.4,0);
     \draw[thick] (0,0) -- (-1.1,-1.5) coordinate (A);
-    \draw[thick] (A) -- (0.9,-3.1) coordinate (B);
+    \draw[thick] (A) -- (0.3,-3.0) coordinate (B);
     \fill[blue!70!black] (A) circle (3pt); \fill[red!70!black] (B) circle (3pt);
     \node at (0,-3.9) {another allowed configuration};
   \end{scope}
@@ -49,7 +49,7 @@ Schuller is back (the lecture is his; the previous one was given by his substitu
     \node at (0.2,-3.9) {\textbf{not} allowed};
   \end{scope}
 \end{tikzpicture}
-\caption*{The planar double pendulum: two allowed configurations of the two masses, and a configuration of absolute space which does not satisfy the two constraints (each mass at a wrong distance from its rod's end).}
+\caption*{The planar double pendulum: two allowed configurations of the two masses, and a configuration of absolute space which does not satisfy the two constraints (the second mass is too far from the first).}
 \end{nfigure}
 The positions of the two particles in the first picture form an \emph{allowed configuration} in the presence of the constraints; another allowed configuration is the second position; \emph{not} allowed would be, for instance, one particle here and the other there: it is a configuration in absolute space, but it does not agree with the two constraints \ts{16}{1}{1:06}--\ts{16}{1}{1:27}. Today we see how to describe this theoretically.
 
@@ -102,7 +102,7 @@ At \ts{16}{1}{22:04} $f$ is the \emph{number of constraints}, so that $\dim\math
 Picture, for one particle in two dimensions (there the configuration space is the absolute space itself): a simple pendulum has as possible places only the points of a circle; the whole absolute space is $\mathcal Q$ (two-dimensional), the circle is $\mathcal Z\subset\mathcal Q$, and it can be drawn in the same space \ts{16}{1}{22:45}--\ts{16}{1}{23:49}. But how long is the pendulum rod? The pendulum can swing around a whole circle, so $\mathcal Z$ is the manifold $S^1$; but there can be a small $S^1$ or a big one, depending on the rod; one wants to know exactly \emph{how the circle is embedded}. That is the precise \emph{position} of $\mathcal Z$ in $\mathcal Q$ \ts{16}{1}{23:49}--\ts{16}{1}{24:54}.
 
 \begin{definition}[New concepts: the embedding $h$ of the constraint]\label{def:zw-h}
-The precise position of $\mathcal Z$ in $\mathcal Q$ is encoded, or given, by an \textbf{injective smooth map}
+The precise position of $\mathcal Z$ in $\mathcal Q$ is encoded, or given, by an \textbf{injective smooth map} [precisely an embedding: also its push-forward must be injective at every point, otherwise the metric induced below can degenerate]
 \[
   h\colon\mathcal Z\to\mathcal Q ,
 \]
@@ -273,7 +273,7 @@ The fourth item: \textbf{the Lagrangian of a free, uncharged particle with const
 \begin{equation}\label{eq:zw-Lfree}
   L(Y)\;=\;\tfrac12\,m\,g_{\pi(Y)}(Y,Y),
 \end{equation}
-the metric at the foot point inserted twice: the kinetic energy of the state $Y$ (that was two lectures before the previous one, \cref{def:var-Lfree}) \ts{16}{1}{1:17:18}--\ts{16}{1}{1:18:42}. (Schuller leaves out the mass in the formula on the board and says it is understood.)
+the metric at the foot point inserted twice: the kinetic energy of the state $Y$ (that was two lectures ago, \cref{def:var-Lfree}) \ts{16}{1}{1:17:18}--\ts{16}{1}{1:18:42}. (Schuller leaves out the mass in the formula on the board and says it is understood.)
 
 Now we establish a constraint, \emph{any} constraint (in the exercise session the pendulum and others are done concretely; here it stays general): for instance $\mathcal Z=S^1$ and $h$ the embedding of the circle in absolute space, but he leaves this open \ts{16}{1}{1:18:42}--\ts{16}{1}{1:19:44}. What is the Lagrangian $L_{\mathcal Z}$ of the constrained system? By the strategy, first the push-forward $h_*\colon T\mathcal Z\to T\mathcal Q$ and then $L_{\mathcal Z}=L\circ h_*$, \eqref{eq:zw-LZ} \ts{16}{1}{1:19:44}--\ts{16}{1}{1:20:27}.
 
